@@ -1,0 +1,77 @@
+[
+  {
+    "tipe": "ukur",
+    "kode_alat": "UK-01",
+    "nama_alat": "Jangka Sorong Digital",
+    "kondisi": "Baik",
+    "sedang_dipinjam": false,
+    "peminjam": null,
+    "riwayat_log": [],
+    "satuan": "mm",
+    "akurasi": "±0.01 mm"
+  },
+  {
+    "tipe": "ukur",
+    "kode_alat": "UK-02",
+    "nama_alat": "Multimeter Analog",
+    "kondisi": "Baik",
+    "sedang_dipinjam": false,
+    "peminjam": null,
+    "riwayat_log": [
+      "[2026-11-29 20:49] [Peminjaman] Dipinjam oleh Jono",
+      "[2026-11-29 20:57] [Pengembalian] Dikembalikan oleh Jono | Kondisi akhir: Baik",
+      "[2026-11-29 20:57] [Kalibrasi Alat Ukur] Petugas Pak Paryo -> PERLU PENYESUAIAN (Satuan: Volt/Ohm, Akurasi: ±1.5%)",
+      "[2026-11-29 20:58] [Perawatan] Teknisi Mr Roni: Ganti Baut"
+    ],
+    "satuan": "Volt/Ohm",
+    "akurasi": "±1.5%"
+  },
+  {
+    "tipe": "elektronik",
+    "kode_alat": "EL-01",
+    "nama_alat": "Solder Station",
+    "kondisi": "Baik",
+    "sedang_dipinjam": true,
+    "peminjam": "Guido",
+    "riwayat_log": [
+      "[2026-12-02 12:12] [Peminjaman] Dipinjam oleh Guido",
+      "[2026-12-02 12:12] [Pengembalian] Dikembalikan oleh Guido | Kondisi akhir: Baik",
+      "[2026-12-02 12:13] [Peminjaman] Dipinjam oleh Guido"
+    ],
+    "daya_watt": 60,
+    "tegangan": "220V AC"
+  },
+  {
+    "tipe": "elektronik",
+    "kode_alat": "EL-02",
+    "nama_alat": "Power Supply DC",
+    "kondisi": "Perlu Perawatan",
+    "sedang_dipinjam": false,
+    "peminjam": null,
+    "riwayat_log": [],
+    "daya_watt": 150,
+    "tegangan": "0-30V DC"
+  },
+  {
+    "tipe": "ukur",
+    "kode_alat": "VC",
+    "nama_alat": "Vernier Calliper",
+    "kondisi": "Baik",
+    "sedang_dipinjam": false,
+    "peminjam": null,
+    "riwayat_log": [],
+    "satuan": "mm",
+    "akurasi": "0.01"
+  },
+  {
+    "tipe": "elektronik",
+    "kode_alat": "JH",
+    "nama_alat": "Cas Aki",
+    "kondisi": "Baik",
+    "sedang_dipinjam": false,
+    "peminjam": null,
+    "riwayat_log": [],
+    "daya_watt": 110,
+    "tegangan": "5"
+  }
+]
